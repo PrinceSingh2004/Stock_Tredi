@@ -1,0 +1,85 @@
+.stock-view-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: max-content;
+  transition: color 0.2s;
+}
+
+.back-btn:hover {
+  color: var(--text-primary);
+}
+
+.stock-view-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stock-title-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stock-avatar-large {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--bg-panel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  border: 1px solid var(--border-color);
+}
+
+.stock-symbol-large {
+  font-size: 28px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.stock-name-large {
+  font-size: 15px;
+}
+
+.stock-price-section {
+  text-align: right;
+}
+
+.current-price-large {
+  font-size: 36px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.price-change-large {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.stock-view-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 1200px) {
+  .stock-view-grid {
+    grid-template-columns: 1fr;
+  }
+}

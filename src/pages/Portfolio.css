@@ -1,0 +1,132 @@
+.portfolio-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.portfolio-table-wrapper {
+  overflow-x: auto;
+}
+
+.col {
+  flex: 1;
+  min-width: 100px;
+}
+
+.col.right {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.table-header-row {
+  display: flex;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-row {
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row.hoverable {
+  cursor: pointer;
+}
+
+.table-row.hoverable:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.asset-col {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+}
+
+.stock-symbol {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.stock-name, .order-id {
+  font-size: 13px;
+}
+
+.font-bold {
+  font-weight: 600;
+}
+
+.price-change {
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.return-pct {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.type-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.type-badge.buy {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.type-badge.sell {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.filled {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+}
+
+.empty-state {
+  padding: 48px;
+  text-align: center;
+}
